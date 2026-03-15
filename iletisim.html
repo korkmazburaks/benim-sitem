@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guneydogudan iletisim - Bize ulasin, siparisleriniz icin WhatsApp'tan yazin.">
+    <title>Iletisim | Guneydogudan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&#127807;</div>
+                <div class="logo-text">Guneydogu<span>dan</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Urunler</a></li>
+                <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                <li><a href="iletisim.html" class="active">Iletisim</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/905XXXXXXXXX" class="nav-cart">&#128722;</a>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SAYFA BANNER -->
+    <section class="page-banner">
+        <h1>Iletisim</h1>
+        <p>Sorulariniz ve siparisleriniz icin bize ulasin</p>
+        <div class="breadcrumb">
+            <a href="index.html">Ana Sayfa</a> / <span>Iletisim</span>
+        </div>
+    </section>
+
+    <!-- ILETISIM -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 style="font-size:1.8rem; color:var(--primary-dark); margin-bottom:8px;">Bizimle Iletisime Gecin</h2>
+                    <p style="color:var(--text-light); margin-bottom:28px;">Siparisleriniz, sorulariniz veya is birliqi teklifleriniz icin asagidaki kanallardan bize ulasabilirsiniz.</p>
+
+                    <div class="contact-info-card">
+                        <div class="icon">&#128172;</div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>0(5XX) XXX XX XX<br>7/24 mesaj atabilirsiniz</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="icon">&#128222;</div>
+                        <div>
+                            <h3>Telefon</h3>
+                            <p>0(5XX) XXX XX XX<br>Hafta ici 09:00 - 18:00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="icon">&#9993;</div>
+                        <div>
+                            <h3>E-posta</h3>
+                            <p>info@guneydogudan.com<br>24 saat icerisinde donus yapariz</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="icon">&#128205;</div>
+                        <div>
+                            <h3>Adres</h3>
+                            <p>Guneydogu Anadolu Bolgesi<br>Turkiye</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:16px;">
+                        <a href="https://wa.me/905XXXXXXXXX?text=Merhaba,%20bilgi%20almak%20istiyorum" class="btn btn-gold" style="width:100%; justify-content:center;">WhatsApp ile Hemen Yaz &#8594;</a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Mesaj Gonderin</h3>
+                    <form action="#" method="POST" onsubmit="handleForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Adiniz Soyadiniz</label>
+                                <input type="text" id="name" name="name" placeholder="Ornek: Ahmet Yilmaz" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone" placeholder="05XX XXX XX XX">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-posta</label>
+                            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Konu</label>
+                            <select id="subject" name="subject">
+                                <option value="">Konu Secin</option>
+                                <option value="siparis">Siparis Vermek Istiyorum</option>
+                                <option value="bilgi">Urun Hakkinda Bilgi</option>
+                                <option value="kargo">Kargo Takip</option>
+                                <option value="sikayet">Sikayet / Oneri</option>
+                                <option value="isbirligi">Is Birligi</option>
+                                <option value="diger">Diger</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesajiniz</label>
+                            <textarea id="message" name="message" placeholder="Mesajinizi buraya yazin..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Mesaj Gonder &#8594;</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIKCA SORULAN SORULAR -->
+    <section style="padding:80px 0; background:var(--bg-white);">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">SSS</span>
+                <h2>Sikca Sorulan Sorular</h2>
+                <p>Merak ettiginiz sorularin cevaplari</p>
+            </div>
+            <div style="max-width:700px; margin:0 auto;">
+                <div style="border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;">
+                    <details>
+                        <summary style="padding:18px 24px; cursor:pointer; font-weight:600; font-size:0.95rem; background:var(--bg-cream);">Siparis nasil verebilirim?</summary>
+                        <div style="padding:16px 24px; color:var(--text-medium); font-size:0.9rem; line-height:1.7;">
+                            WhatsApp uzerinden veya iletisim formumuz araciligiyla kolayca siparis verebilirsiniz. Urun sayfamizda her urunun yanindaki sepet ikonuna tiklayarak dogrudan WhatsApp'a yonlendirilirsiniz.
+                        </div>
+                    </details>
+                </div>
+                <div style="border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;">
+                    <details>
+                        <summary style="padding:18px 24px; cursor:pointer; font-weight:600; font-size:0.95rem; background:var(--bg-cream);">Kargo suresi ne kadar?</summary>
+                        <div style="padding:16px 24px; color:var(--text-medium); font-size:0.9rem; line-height:1.7;">
+                            Siparisleriniz 1-3 is gunu icerisinde kargoya verilir. Kargo suresi bulundugunuz bolgeye gore 1-4 gun arasinda degismektedir.
+                        </div>
+                    </details>
+                </div>
+                <div style="border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;">
+                    <details>
+                        <summary style="padding:18px 24px; cursor:pointer; font-weight:600; font-size:0.95rem; background:var(--bg-cream);">Kapida odeme var mi?</summary>
+                        <div style="padding:16px 24px; color:var(--text-medium); font-size:0.9rem; line-height:1.7;">
+                            Evet, kapida nakit odeme ve kapida kartla odeme seceneklerimiz mevcuttur. Ayrica havale/EFT ile de odeme yapabilirsiniz.
+                        </div>
+                    </details>
+                </div>
+                <div style="border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;">
+                    <details>
+                        <summary style="padding:18px 24px; cursor:pointer; font-weight:600; font-size:0.95rem; background:var(--bg-cream);">Urunler gercekten dogal mi?</summary>
+                        <div style="padding:16px 24px; color:var(--text-medium); font-size:0.9rem; line-height:1.7;">
+                            Evet, tum urunlerimiz %100 dogal ve katkilsizdir. Hicbir kimyasal koruyucu, yapay renklendirici veya aroma kullanilmamaktadir. Ureticilerimizi sahsen taniyor ve duzenli denetliyoruz.
+                        </div>
+                    </details>
+                </div>
+                <div style="border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;">
+                    <details>
+                        <summary style="padding:18px 24px; cursor:pointer; font-weight:600; font-size:0.95rem; background:var(--bg-cream);">Iade politikaniz nedir?</summary>
+                        <div style="padding:16px 24px; color:var(--text-medium); font-size:0.9rem; line-height:1.7;">
+                            Urunlerimizi teslim aldiginizda herhangi bir sorun varsa (hasarli, hatali urun vb.) 3 gun icerisinde bize bildirmeniz halinde ucretsiz degisim veya iade yapilmaktadir.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Guneydogu<span style="color:#c8a951">dan</span></span>
+                    <p>Guneydogu Anadolu'nun dogal ve geleneksel lezzetlerini en taze haliyle sofraniza tasiyoruz.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">&#128247;</a>
+                        <a href="#" class="social-link">f</a>
+                        <a href="#" class="social-link">&#120143;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Hizli Erisim</h3>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="urunler.html">Urunler</a></li>
+                        <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                        <li><a href="iletisim.html">Iletisim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kategoriler</h3>
+                    <ul>
+                        <li><a href="urunler.html">Bal Cesitleri</a></li>
+                        <li><a href="urunler.html">Baharatlar</a></li>
+                        <li><a href="urunler.html">Kuruyemisler</a></li>
+                        <li><a href="urunler.html">Ozel Urunler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Iletisim</h3>
+                    <ul class="footer-contact">
+                        <li><span class="icon">&#128205;</span> Guneydogu Anadolu, Turkiye</li>
+                        <li><span class="icon">&#128222;</span> 0(5XX) XXX XX XX</li>
+                        <li><span class="icon">&#9993;</span> info@guneydogudan.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Guneydogudan. Tum haklari saklidir.</p>
+                <p><a href="#">Gizlilik Politikasi</a> | <a href="#">Kullanim Sartlari</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905XXXXXXXXX" class="whatsapp-float">&#128172;</a>
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        window.addEventListener('scroll', function() {
+            document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+            document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 500);
+        });
+
+        function handleForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('message').value;
+            const whatsappMsg = encodeURIComponent('Merhaba, ben ' + name + '. ' + message);
+            window.open('https://wa.me/905XXXXXXXXX?text=' + whatsappMsg, '_blank');
+        }
+    </script>
+</body>
+</html>

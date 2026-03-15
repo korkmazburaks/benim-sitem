@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guneydogudan dogal urunler - Bal, baharat, kuruyemis ve daha fazlasi.">
+    <title>Urunlerimiz | Guneydogudan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&#127807;</div>
+                <div class="logo-text">Guneydogu<span>dan</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html" class="active">Urunler</a></li>
+                <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                <li><a href="iletisim.html">Iletisim</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/905XXXXXXXXX" class="nav-cart" title="WhatsApp ile siparis">&#128722;</a>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SAYFA BANNER -->
+    <section class="page-banner">
+        <h1>Urunlerimiz</h1>
+        <p>Guneydogu'nun en ozel dogal lezzetleri</p>
+        <div class="breadcrumb">
+            <a href="index.html">Ana Sayfa</a> / <span>Urunler</span>
+        </div>
+    </section>
+
+    <!-- URUNLER -->
+    <section class="products-page">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-tags">
+                    <button class="filter-tag active" onclick="filterProducts('all')">Tumunu Goster</button>
+                    <button class="filter-tag" onclick="filterProducts('bal')">Bal</button>
+                    <button class="filter-tag" onclick="filterProducts('baharat')">Baharatlar</button>
+                    <button class="filter-tag" onclick="filterProducts('kuruyemis')">Kuruyemis</button>
+                    <button class="filter-tag" onclick="filterProducts('ozel')">Ozel Urunler</button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <!-- BAL URUNLERI -->
+                <div class="product-card" data-category="bal">
+                    <div class="product-image">
+                        <span class="product-badge badge-popular">Cok Satan</span>
+                        &#127855;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bal</span>
+                        <h3>Karakovan Bali (850gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(124)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;450</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Karakovan%20Bali%20850gr%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bal">
+                    <div class="product-image">
+                        &#127855;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bal</span>
+                        <h3>Cicek Bali (1kg)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(89)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;350</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Cicek%20Bali%201kg%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bal">
+                    <div class="product-image">
+                        <span class="product-badge badge-new">Yeni</span>
+                        &#127855;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bal</span>
+                        <h3>Suzme Bal (500gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(45)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;280</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Suzme%20Bal%20500gr%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BAHARAT URUNLERI -->
+                <div class="product-card" data-category="baharat">
+                    <div class="product-image">
+                        <span class="product-badge badge-popular">Cok Satan</span>
+                        &#127798;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baharat</span>
+                        <h3>Urfa Isot Biberi (500gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(87)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;180</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Isot%20Biberi%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="baharat">
+                    <div class="product-image">
+                        &#127798;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baharat</span>
+                        <h3>Pul Biber (250gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(112)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;90</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Pul%20Biber%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="baharat">
+                    <div class="product-image">
+                        &#127798;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baharat</span>
+                        <h3>Sumak (300gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(64)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;75</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Sumak%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="baharat">
+                    <div class="product-image">
+                        <span class="product-badge badge-new">Yeni</span>
+                        &#127798;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baharat</span>
+                        <h3>Zahter (200gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(31)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;110</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Zahter%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KURUYEMIS URUNLERI -->
+                <div class="product-card" data-category="kuruyemis">
+                    <div class="product-image">
+                        <span class="product-badge badge-organic">Organik</span>
+                        &#129372;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Kuruyemis</span>
+                        <h3>Antep Fistigi - Ic (1kg)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(203)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;650</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Antep%20Fistigi%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="kuruyemis">
+                    <div class="product-image">
+                        &#129372;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Kuruyemis</span>
+                        <h3>Ceviz Ici (500gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(76)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;220</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Ceviz%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="kuruyemis">
+                    <div class="product-image">
+                        &#129372;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Kuruyemis</span>
+                        <h3>Badem - Ic (500gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(42)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;190</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Badem%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OZEL URUNLER -->
+                <div class="product-card" data-category="ozel">
+                    <div class="product-image">
+                        <span class="product-badge badge-sale">%20 Indirim</span>
+                        &#129379;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Uzum Pekmezi (750ml)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(56)</span></div>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">&#8378;120</span>
+                                <span class="price-old">&#8378;150</span>
+                            </div>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Pekmez%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="ozel">
+                    <div class="product-image">
+                        &#129379;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Tahin (500gr)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(93)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;140</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Tahin%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="ozel">
+                    <div class="product-image">
+                        <span class="product-badge badge-popular">Cok Satan</span>
+                        &#127813;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Dogal Zeytin (1kg)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(68)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;160</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Zeytin%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="ozel">
+                    <div class="product-image">
+                        &#127862;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Zeytinyagi - Sizma (1L)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(37)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;320</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Zeytinyagi%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="ozel">
+                    <div class="product-image">
+                        <span class="product-badge badge-new">Yeni</span>
+                        &#127847;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Dogal Sabun Seti (4'lu)</h3>
+                        <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(28)</span></div>
+                        <div class="product-price">
+                            <span class="price">&#8378;200</span>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Sabun%20Seti%20siparis%20vermek%20istiyorum" class="add-cart-btn">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Guneydogu<span style="color:#c8a951">dan</span></span>
+                    <p>Guneydogu Anadolu'nun dogal ve geleneksel lezzetlerini en taze haliyle sofraniza tasiyoruz.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">&#128247;</a>
+                        <a href="#" class="social-link">f</a>
+                        <a href="#" class="social-link">&#120143;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Hizli Erisim</h3>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="urunler.html">Urunler</a></li>
+                        <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                        <li><a href="iletisim.html">Iletisim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kategoriler</h3>
+                    <ul>
+                        <li><a href="urunler.html">Bal Cesitleri</a></li>
+                        <li><a href="urunler.html">Baharatlar</a></li>
+                        <li><a href="urunler.html">Kuruyemisler</a></li>
+                        <li><a href="urunler.html">Ozel Urunler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Iletisim</h3>
+                    <ul class="footer-contact">
+                        <li><span class="icon">&#128205;</span> Guneydogu Anadolu, Turkiye</li>
+                        <li><span class="icon">&#128222;</span> 0(5XX) XXX XX XX</li>
+                        <li><span class="icon">&#9993;</span> info@guneydogudan.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Guneydogudan. Tum haklari saklidir.</p>
+                <p><a href="#">Gizlilik Politikasi</a> | <a href="#">Kullanim Sartlari</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/905XXXXXXXXX" class="whatsapp-float">&#128172;</a>
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Filter products
+        function filterProducts(category) {
+            const cards = document.querySelectorAll('.product-card');
+            const tags = document.querySelectorAll('.filter-tag');
+
+            tags.forEach(tag => tag.classList.remove('active'));
+            event.target.classList.add('active');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 50);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    setTimeout(() => { card.style.display = 'none'; }, 300);
+                }
+            });
+        }
+
+        // Header scroll
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const scrollTop = document.getElementById('scrollTop');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+            scrollTop.classList.toggle('visible', window.scrollY > 500);
+        });
+
+        // Scroll animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.product-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
