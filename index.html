@@ -1,30 +1,422 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
-    <title>GitHub'dan Site</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f0f8ff;
-            margin-top: 50px;
-        }
-        h1 {
-            color: #ff6b6b;
-        }
-        .btn {
-            background-color: #4CAF50;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guneydogudan - Guneydogu Anadolu'nun en dogal urunleri. Bal, baharat, kuruyemis ve daha fazlasi.">
+    <title>Guneydogudan | Dogal Urunler - Guneydogu'nun Bereketiyle</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Tabletimle GitHub Kullanıyorum! 🚀</h1>
-    <p>Bu site tamamen Huawei tabletimden yayında!</p>
-    <button class="btn">Tıkla</button>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&#127807;</div>
+                <div class="logo-text">Guneydogu<span>dan</span></div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Urunler</a></li>
+                <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                <li><a href="iletisim.html">Iletisim</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/905XXXXXXXXX" class="nav-cart" title="WhatsApp ile siparis">&#128722;
+                </a>
+                <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">&#127793; %100 Dogal ve Katkilsiz</div>
+                <h1>Guneydogu'nun <span class="highlight">Bereketini</span> Sofraniza Tasiyoruz</h1>
+                <p>Mezopotamya topraklarinin binlerce yillik lezzet mirasini, aracisiz ve katkilsiz olarak kapiiniza getiriyoruz.</p>
+                <div class="hero-buttons">
+                    <a href="urunler.html" class="btn btn-primary">Urunleri Kesfet &#8594;</a>
+                    <a href="hakkimizda.html" class="btn btn-outline">Hikayemiz</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Mutlu Musteri</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Dogal Urun</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>%100</h3>
+                        <p>Dogal Garanti</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-main">&#127808;</div>
+                    <div class="floating-badge">
+                        <div class="badge-icon badge-green">&#127855;</div>
+                        Taze Urunler
+                    </div>
+                    <div class="floating-badge">
+                        <div class="badge-icon badge-gold">&#9733;</div>
+                        Premium Kalite
+                    </div>
+                    <div class="floating-badge">
+                        <div class="badge-icon badge-orange">&#128666;</div>
+                        Hizli Kargo
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORiLER -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Kategoriler</span>
+                <h2>Dogal Urun Dunyamiz</h2>
+                <p>Guneydogu Anadolu'nun en ozel lezzetlerini kategorilere ayirdik</p>
+            </div>
+            <div class="category-grid">
+                <a href="urunler.html" class="category-card">
+                    <div class="category-icon">&#127855;</div>
+                    <h3>Bal Cesitleri</h3>
+                    <p>Karakovan, cicek, suzme bal</p>
+                </a>
+                <a href="urunler.html" class="category-card">
+                    <div class="category-icon">&#127798;</div>
+                    <h3>Baharatlar</h3>
+                    <p>Isot, sumak, pul biber</p>
+                </a>
+                <a href="urunler.html" class="category-card">
+                    <div class="category-icon">&#129372;</div>
+                    <h3>Kuruyemis</h3>
+                    <p>Antep fistigi, badem, ceviz</p>
+                </a>
+                <a href="urunler.html" class="category-card">
+                    <div class="category-icon">&#127942;</div>
+                    <h3>Ozel Urunler</h3>
+                    <p>Pekmez, tahin, zeytin</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ONE CIKAN URUNLER -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">One Cikanlar</span>
+                <h2>En Cok Tercih Edilenler</h2>
+                <p>Musterilerimizin en cok begenip tekrar siparis verdigi urunler</p>
+            </div>
+            <div class="product-grid">
+                <!-- Urun 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge badge-popular">Cok Satan</span>
+                        &#127855;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bal</span>
+                        <h3>Karakovan Bali (850gr)</h3>
+                        <div class="product-rating">
+                            &#9733;&#9733;&#9733;&#9733;&#9733; <span>(124 yorum)</span>
+                        </div>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">&#8378;450</span>
+                            </div>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Karakovan%20Bali%20siparis%20vermek%20istiyorum" class="add-cart-btn" title="Siparis Ver">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Urun 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge badge-new">Yeni</span>
+                        &#127798;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baharat</span>
+                        <h3>Urfa Isot Biberi (500gr)</h3>
+                        <div class="product-rating">
+                            &#9733;&#9733;&#9733;&#9733;&#9733; <span>(87 yorum)</span>
+                        </div>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">&#8378;180</span>
+                            </div>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Isot%20Biberi%20siparis%20vermek%20istiyorum" class="add-cart-btn" title="Siparis Ver">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Urun 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge badge-organic">Organik</span>
+                        &#129372;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Kuruyemis</span>
+                        <h3>Antep Fistigi - Ic (1kg)</h3>
+                        <div class="product-rating">
+                            &#9733;&#9733;&#9733;&#9733;&#9734; <span>(203 yorum)</span>
+                        </div>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">&#8378;650</span>
+                            </div>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Antep%20Fistigi%20siparis%20vermek%20istiyorum" class="add-cart-btn" title="Siparis Ver">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Urun 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge badge-sale">%20 Indirim</span>
+                        &#129379;
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ozel</span>
+                        <h3>Uzum Pekmezi (750ml)</h3>
+                        <div class="product-rating">
+                            &#9733;&#9733;&#9733;&#9733;&#9733; <span>(56 yorum)</span>
+                        </div>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">&#8378;120</span>
+                                <span class="price-old">&#8378;150</span>
+                            </div>
+                            <a href="https://wa.me/905XXXXXXXXX?text=Pekmez%20siparis%20vermek%20istiyorum" class="add-cart-btn" title="Siparis Ver">&#128722;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center; margin-top:48px;">
+                <a href="urunler.html" class="btn btn-outline">Tum Urunleri Gor &#8594;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEDEN BIZ -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Neden Guneydogudan?</span>
+                <h2>Farkiniz Burada</h2>
+                <p>Her urunumuzun arkasinda bir hikaye ve bir uretici ailesi var</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">&#127793;</div>
+                    <h3>%100 Dogal</h3>
+                    <p>Hicbir kimyasal katki maddesi kullanilmaz. Tamamen dogal ve geleneksel yontemlerle uretilir.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128101;</div>
+                    <h3>Ureticiden Direkt</h3>
+                    <p>Arada hicbir araci yok. Ureticilerimizden dogrudan sofraniza ulasir.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128666;</div>
+                    <h3>Hizli Gonderim</h3>
+                    <p>Siparisleriniz ozenle paketlenerek 1-3 is gunu icerisinde kargoya verilir.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#128274;</div>
+                    <h3>Guvenli Alisveris</h3>
+                    <p>Kapida odeme imkani ve urun garantisi ile guvenle alisveris yapin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YORUMLAR -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Musterilerimiz Ne Diyor?</span>
+                <h2>Gercek Deneyimler</h2>
+                <p>Binlerce mutlu musterimizden bazilari</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>"Karakovan balini ilk tattiqimda farkini hemen anladim. Markettekilere hic benzemiyor, gercekten dogal!"</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AY</div>
+                        <div class="author-info">
+                            <h4>Ayse Yilmaz</h4>
+                            <p>Istanbul</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>"Isot biberinin lezzeti mukemmel. Yillardir boyle kaliteli baharat bulamiyordum. Artik surekli musteriyim."</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Mehmet Kaya</h4>
+                            <p>Ankara</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>"Kargo cok hizli geldi ve paketleme muhtesemdi. Antep fistigi tazecikydi. Herkese tavsiye ederim!"</blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FD</div>
+                        <div class="author-info">
+                            <h4>Fatma Demir</h4>
+                            <p>Izmir</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-inner">
+                <div class="cta-content">
+                    <h2>Ilk Siparisine Ozel %10 Indirim!</h2>
+                    <p>WhatsApp uzerinden hemen siparis verin, ilk siparisinizdeozel indirimden yararlarin.</p>
+                    <div class="cta-features">
+                        <div class="cta-feature">
+                            <span class="check">&#10003;</span>
+                            <span>Kapida Odeme Imkani</span>
+                        </div>
+                        <div class="cta-feature">
+                            <span class="check">&#10003;</span>
+                            <span>Ucretsiz Kargo (200 TL uzeri)</span>
+                        </div>
+                        <div class="cta-feature">
+                            <span class="check">&#10003;</span>
+                            <span>Iade Garantisi</span>
+                        </div>
+                    </div>
+                    <div style="margin-top:28px;">
+                        <a href="https://wa.me/905XXXXXXXXX?text=Merhaba,%20siparis%20vermek%20istiyorum" class="btn btn-gold">WhatsApp ile Siparis Ver &#8594;</a>
+                    </div>
+                </div>
+                <div class="cta-image">&#127805;</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">Guneydogu<span style="color:#c8a951">dan</span></span>
+                    <p>Guneydogu Anadolu'nun dogal ve geleneksel lezzetlerini en taze haliyle sofraniza tasiyoruz. Her urunumuz sevgiyle secilir, ozenle paketlenir.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" title="Instagram">&#128247;</a>
+                        <a href="#" class="social-link" title="Facebook">f</a>
+                        <a href="#" class="social-link" title="Twitter">&#120143;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Hizli Erisim</h3>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="urunler.html">Urunler</a></li>
+                        <li><a href="hakkimizda.html">Hakkimizda</a></li>
+                        <li><a href="iletisim.html">Iletisim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kategoriler</h3>
+                    <ul>
+                        <li><a href="urunler.html">Bal Cesitleri</a></li>
+                        <li><a href="urunler.html">Baharatlar</a></li>
+                        <li><a href="urunler.html">Kuruyemisler</a></li>
+                        <li><a href="urunler.html">Ozel Urunler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Iletisim</h3>
+                    <ul class="footer-contact">
+                        <li><span class="icon">&#128205;</span> Guneydogu Anadolu, Turkiye</li>
+                        <li><span class="icon">&#128222;</span> 0(5XX) XXX XX XX</li>
+                        <li><span class="icon">&#9993;</span> info@guneydogudan.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Guneydogudan. Tum haklari saklidir.</p>
+                <p><a href="#">Gizlilik Politikasi</a> | <a href="#">Kullanim Sartlari</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/905XXXXXXXXX?text=Merhaba,%20bilgi%20almak%20istiyorum" class="whatsapp-float" title="WhatsApp ile iletisime gecin">
+        &#128172;
+    </a>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const scrollTop = document.getElementById('scrollTop');
+
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            if (window.scrollY > 500) {
+                scrollTop.classList.add('visible');
+            } else {
+                scrollTop.classList.remove('visible');
+            }
+        });
+
+        // Scroll animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.category-card, .product-card, .feature-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+
 </body>
 </html>
